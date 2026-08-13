@@ -1,0 +1,695 @@
+Renesas Optimizing Linker (W3.06.00 )             13-Aug-2026 08:41:50
+
+*** Options ***
+
+-MAKEUD=DefaultBuild\test_seg.lk.ud
+-subcommand=DefaultBuild\test_seg.clnk
+-Input=DefaultBuild\cstart.obj
+-Input=DefaultBuild\main.obj
+-Input=DefaultBuild\start_up.obj
+-Input=DefaultBuild\delay.obj
+-Input=DefaultBuild\option_byte.obj
+-Input=DefaultBuild\timer.obj
+-Input=DefaultBuild\interval_timer_12bit.obj
+-Input=DefaultBuild\iic.obj
+-Input=DefaultBuild\temp_cal.obj
+-Input=DefaultBuild\uart.obj
+-Input=DefaultBuild\control.obj
+-SECURITY_ID=00000000000000000000
+-DEVICE=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1211A.DVF
+-DEBug
+-NOCOmpress
+-NOOPtimize
+-OUtput=DefaultBuild\test_seg.abs
+-OCDBG=85
+-DEBUG_MONITOR
+-RRM=FFEDC
+-VECT=_Dummy
+-LISt=DefaultBuild\test_seg.map
+-SHow=SYmbol,Total_size,VECTOR
+-AUTO_SECTION_LAYOUT
+-ROm=.data=.dataR
+-NOMessage
+-MEMory=High
+-NOLOgo
+-LIBrary=DefaultBuild\test_seg.lib
+-end
+
+*** Error information ***
+
+*** Mapping List ***
+
+SECTION                            START      END         SIZE   ALIGN
+.vect
+                                  00000000  0000007f        80   0
+.data
+                                  00000080  00000081         2   2
+.option_byte
+                                  000000c0  000000c3         4   1
+.security_id
+                                  000000c4  000000cd         a   1
+.monitor1
+                                  000000ce  000000d7         a   1
+.constf
+                                  000000d8  00000163        8c   2
+.text
+                                  00000164  00000256        f3   1
+.const
+                                  00000800  00000857        58   2
+.textf
+                                  00000858  000017a0       f49   1
+.SLIB
+                                  000017a1  00002add      133d   1
+.monitor2
+                                  00003e00  00003fff       200   1
+.dataR
+                                  000ff700  000ff701         2   2
+.bss
+                                  000ff702  000ff893       192   2
+.rrm
+                                  000ffedc  000ffedf         4   1
+
+*** Total Section Size ***
+
+RAMDATA SECTION:  00000198 Byte(s)
+ROMDATA SECTION:  0000037e Byte(s)
+PROGRAM SECTION:  00002379 Byte(s)
+
+*** Symbol List ***
+
+SECTION=
+FILE=                               START        END    SIZE
+  SYMBOL                            ADDR        SIZE    INFO      COUNTS  OPT
+
+SECTION=.vect
+FILE=rlink_generates_04
+                                  00000000  0000007f        80
+
+SECTION=.data
+FILE=errno
+                                  00000080  00000081         2
+
+SECTION=.option_byte
+FILE=DefaultBuild\option_byte.obj
+                                  000000c0  000000c3         4
+
+SECTION=.security_id
+FILE=rlink_generates_03
+                                  000000c4  000000cd         a
+
+SECTION=.monitor1
+FILE=rlink_generates_01
+                                  000000ce  000000d7         a
+
+SECTION=.constf
+FILE=expf
+                                  000000d8  000000ff        28
+  _expf_coeff@1
+                                  000000d8        18   data ,l         * 
+  _const_tbl@2
+                                  000000f0        10   data ,l         * 
+FILE=_REL_in_exps
+                                  00000100  0000013b        3c
+  _LOG2E@3@_REL_in_exps
+                                  00000100         4   data ,l         * 
+  _exp_lcoef@2@_REL_in_exps
+                                  00000104        1c   data ,l         * 
+  _exp_hcoef@1@_REL_in_exps
+                                  00000120        1c   data ,l         * 
+FILE=_REL_in_logs
+                                  0000013c  00000163        28
+  _RT2@1@_REL_in_logs
+                                  0000013c         4   data ,l         * 
+  _NRT2@2@_REL_in_logs
+                                  00000140         4   data ,l         * 
+  _log_coef@3@_REL_in_logs
+                                  00000144        20   data ,l         * 
+
+SECTION=.text
+FILE=DefaultBuild\cstart.obj
+                                  00000164  00000167         4
+  _start
+                                  00000164         0   none ,g         * 
+FILE=DefaultBuild\timer.obj
+                                  00000168  0000016f         8
+  _INT_tm02
+                                  00000168         8   func ,g         * 
+FILE=DefaultBuild\interval_timer_12bit.obj
+                                  00000170  00000174         5
+  _INT_interval_timer
+                                  00000170         5   func ,g         * 
+FILE=DefaultBuild\iic.obj
+                                  00000175  00000214        a0
+  _INT_iica
+                                  00000175        a0   func ,g         * 
+FILE=DefaultBuild\uart.obj
+                                  00000215  00000256        42
+  _INT_uart0_send
+                                  00000215        1e   func ,g         * 
+  _INT_uart0_rcv
+                                  00000233        24   func ,g         * 
+
+SECTION=.const
+FILE=DefaultBuild\temp_cal.obj
+                                  00000800  00000857        58
+  _b_const
+                                  00000800        28   data ,g         * 
+  _c0
+                                  00000828         4   data ,g         * 
+  _c1
+                                  0000082c         4   data ,g         * 
+  _c_const
+                                  00000830        28   data ,g         * 
+
+SECTION=.textf
+FILE=DefaultBuild\main.obj
+                                  00000858  000008e1        8a
+  _main
+                                  00000858        88   func ,g         * 
+  _Dummy
+                                  000008e0         2   func ,g         * 
+FILE=DefaultBuild\start_up.obj
+                                  000008e2  0000091e        3d
+  _start_up
+                                  000008e2        3d   func ,g         * 
+  CLR_LOOP
+                                  000008ec         0   none ,l         * 
+  COPY_LOOP
+                                  0000090a         0   none ,l         * 
+  START_MAIN
+                                  00000918         0   none ,l         * 
+  EXIT
+                                  0000091c         0   none ,l         * 
+FILE=DefaultBuild\delay.obj
+                                  0000091f  00000940        22
+  _delay_msec
+                                  0000091f        18   func ,g         * 
+  DLAY_N_MS_LOOP_1
+                                  00000926         0   none ,l         * 
+  DLAY_N_MS_LOOP_2
+                                  0000092a         0   none ,l         * 
+  DELAY_N_MS_EXIT
+                                  00000936         0   none ,l         * 
+  _delay_1_msec
+                                  00000937         a   func ,g         * 
+  DLAY_1_MS_LOOP
+                                  0000093a         0   none ,l         * 
+FILE=DefaultBuild\timer.obj
+                                  00000941  0000099a        5a
+  _timer_array_ini
+                                  00000941         b   func ,g         * 
+  _timer_ch0_ch1_ini
+                                  0000094c        29   func ,g         * 
+  _timer_ch2_ini
+                                  00000975        14   func ,g         * 
+  _p02_to01
+                                  00000989        12   func ,g         * 
+FILE=DefaultBuild\interval_timer_12bit.obj
+                                  0000099b  000009b0        16
+  _interval_timer_12bit_ini
+                                  0000099b        16   func ,g         * 
+FILE=DefaultBuild\iic.obj
+                                  000009b1  00000b43       193
+  _slg_47011_adres_ini
+                                  000009b1        11   func ,g         * 
+  _slg_47011_buffer_rd
+                                  000009c2        7b   func ,g         * 
+  _iica_rd_slg_47011
+                                  00000a3d        23   func ,g         * 
+  _iica_sd_start
+                                  00000a60        1d   func ,g         * 
+  _iica_start_condition
+                                  00000a7d        15   func ,g         * 
+  _iic_ini
+                                  00000a92        43   func ,g         * 
+  _p03_scla0_p04_sdaa0
+                                  00000ad5        2a   func ,g         * 
+  _iic_ini_32pin
+                                  00000aff        45   func ,g         * 
+FILE=DefaultBuild\temp_cal.obj
+                                  00000b44  00001085       542
+  _slg_temp_cal
+                                  00000b44        f0   func ,g         * 
+  _thermistor_temp_cal
+                                  00000c34        d4   func ,g         * 
+  _thermistor_temp_cal_ad_12bit
+                                  00000d08        d4   func ,g         * 
+  _thermistor_thermo_volt
+                                  00000ddc        fb   func ,g         * 
+  _thermo_couple_volt
+                                  00000ed7        91   func ,g         * 
+  _thermo_couple_volt_ad_12bit
+                                  00000f68        99   func ,g         * 
+  _thermo_couple_temp
+                                  00001001        85   func ,g         * 
+FILE=DefaultBuild\uart.obj
+                                  00001086  000013d2       34d
+  _comm_cmd
+                                  00001086        42   func ,g         * 
+  _control_para_write
+                                  000010c8        5f   func ,g         * 
+  _resp_monitor_read
+                                  00001127       1fb   func ,g         * 
+  _buf_crc_cal
+                                  00001322        4b   func ,g         * 
+  _uart_0_ini
+                                  0000136d        50   func ,g         * 
+  _p00_txd0_p01_rxd0
+                                  000013bd        16   func ,g         * 
+FILE=DefaultBuild\control.obj
+                                  000013d3  000017a0       3ce
+  _pid_para_ini
+                                  000013d3        38   func ,g         * 
+  _reflow_control
+                                  0000140b        90   func ,g         * 
+  _step1_proc
+                                  0000149b        8f   func ,g         * 
+  _step2_proc
+                                  0000152a        20   func ,g         * 
+  _step3_proc
+                                  0000154a        8f   func ,g         * 
+  _step4_proc
+                                  000015d9        1f   func ,g         * 
+  _pid_control
+                                  000015f8       1a9   func ,g         * 
+
+SECTION=.SLIB
+FILE=_COM_faddsub
+                                  000017a1  000018db       13b
+  __COM_fsub
+                                  000017fd         0   none ,g         * 
+  __COM_fadd
+                                  00001805         0   none ,g         * 
+FILE=_COM_fdiv
+                                  000018dc  00001a0e       133
+  __COM_fdiv
+                                  0000193b         0   none ,g         * 
+FILE=_COM_fge
+                                  00001a0f  00001a24        16
+  __COM_fge
+                                  00001a0f         0   none ,g         * 
+FILE=_COM_fle
+                                  00001a25  00001a3a        16
+  __COM_fle
+                                  00001a25         0   none ,g         * 
+FILE=_COM_fmul
+                                  00001a3b  00001b53       119
+  __COM_fmul
+                                  00001a86         0   none ,g         * 
+FILE=_COM_fne
+                                  00001b54  00001b64        11
+  __COM_fne
+                                  00001b54         0   none ,g         * 
+FILE=_COM_ftoul
+                                  00001b65  00001b70         c
+  __COM_ftoul
+                                  00001b65         0   none ,g         * 
+FILE=_COM_funordered
+                                  00001b71  00001b7b         b
+  __COM_funordered
+                                  00001b71         0   none ,g         * 
+FILE=_COM_ultof
+                                  00001b7c  00001b81         6
+  __COM_ultof
+                                  00001b7c         0   none ,g         * 
+FILE=expf
+                                  00001b82  00002152       5d1
+  __REL_poly_expf@1
+                                  00001b82       18e   func ,l         * 
+  __REL_poly_expf_scaled@1
+                                  00001d10       1a3   func ,l         * 
+  __REL_expf_r@1
+                                  00001eb3        16   func ,l         * 
+  __REL_expf_large@1
+                                  00001ec9         e   func ,l         * 
+  __REL_expf_special@1
+                                  00001ed7        26   func ,l         * 
+  _expf
+                                  00001efd       256   func ,g         * 
+FILE=powf
+                                  00002153  000021b0        5e
+  _powf
+                                  00002153        5e   func ,g         * 
+FILE=_COM_feq
+                                  000021b1  000021c6        16
+  __COM_feq
+                                  000021b1         0   none ,g         * 
+FILE=_COM_fgt
+                                  000021c7  000021dc        16
+  __COM_fgt
+                                  000021c7         0   none ,g         * 
+FILE=_COM_ftosl
+                                  000021dd  000021e4         8
+  __COM_ftosl
+                                  000021dd         0   none ,g         * 
+FILE=_COM_lshl
+                                  000021e5  000021ff        1b
+  __COM_lshl
+                                  000021ee         0   none ,g         * 
+FILE=_COM_sltof
+                                  00002200  00002217        18
+  __COM_sltof
+                                  00002200         0   none ,g         * 
+FILE=_REL_f_inf
+                                  00002218  0000221f         8
+  __REL_f_inf
+                                  00002218         0   none ,g         * 
+FILE=_REL_f_norm
+                                  00002220  0000222f        10
+  __REL_f_norm
+                                  00002220         0   none ,g         * 
+FILE=_REL_f_round
+                                  00002230  00002242        13
+  __REL_f_round
+                                  00002230         0   none ,g         * 
+FILE=_REL_fcmp
+                                  00002243  0000227a        38
+  __REL_fcmp
+                                  00002243         0   none ,g         * 
+FILE=_REL_fordered_core
+                                  0000227b  00002296        1c
+  __REL_fordered_core
+                                  0000227b         0   none ,g         * 
+FILE=_REL_ftol
+                                  00002297  000022cb        35
+  __REL_ftol
+                                  00002297         0   none ,g         * 
+FILE=_REL_in_pows
+                                  000022cc  000024be       1f3
+  __REL_in_pows
+                                  000022cc       1f3   func ,g         * 
+FILE=_REL_ltof
+                                  000024bf  00002508        4a
+  __REL_ltof
+                                  000024bf         0   none ,g         * 
+FILE=_REL_nanf_value
+                                  00002509  0000250d         5
+  __REL_nanf_value
+                                  00002509         5   func ,g         * 
+FILE=_REL_posinff_value
+                                  0000250e  00002512         5
+  __REL_posinff_value
+                                  0000250e         5   func ,g         * 
+FILE=ldexpf
+                                  00002513  0000256a        58
+  _ldexpf
+                                  00002513        58   func ,g         * 
+FILE=_COM_lshr
+                                  0000256b  0000258b        21
+  __COM_lshr
+                                  00002575         0   none ,g         * 
+FILE=_REL_in_exps
+                                  0000258c  000027c7       23c
+  __REL_polinos@1
+                                  0000258c        73   func ,l         * 
+  __REL_in_exps
+                                  000025ff       1c9   func ,g         * 
+FILE=_REL_in_ldexps
+                                  000027c8  000028be        f7
+  __REL_in_ldexps
+                                  000027c8        f7   func ,g         * 
+FILE=_REL_in_logs
+                                  000028bf  00002ab8       1fa
+  __REL_polinos@1
+                                  000028bf        73   func ,l         * 
+  __REL_in_logs
+                                  00002932       187   func ,g         * 
+FILE=_REL_ltosl
+                                  00002ab9  00002add        25
+  __REL_ltosl
+                                  00002ab9         0   none ,g         * 
+
+SECTION=.monitor2
+FILE=rlink_generates_01
+                                  00003e00  00003fff       200
+
+SECTION=.dataR
+FILE=errno
+                                  000ff700  000ff701         2
+  _errno
+                                  000ff700         2   data ,g         * 
+
+SECTION=.bss
+FILE=DefaultBuild\timer.obj
+                                  000ff702  000ff703         2
+  _flg_1_sec
+                                  000ff702         1   data ,g         * 
+  _cnt_1_sec
+                                  000ff703         1   data ,g         * 
+FILE=DefaultBuild\interval_timer_12bit.obj
+                                  000ff704  000ff704         1
+  _flg_interval
+                                  000ff704         1   data ,g         * 
+FILE=DefaultBuild\iic.obj
+                                  000ff706  000ff757        52
+  _slg_adrs
+                                  000ff706         4   data ,g         * 
+  _slg_buffer_0
+                                  000ff70a         8   data ,g         * 
+  _slg_buffer_1
+                                  000ff712         8   data ,g         * 
+  _slg_buffer_3
+                                  000ff71a         8   data ,g         * 
+  _iic_rcv_data
+                                  000ff722        10   data ,g         * 
+  _iic_sd_data
+                                  000ff732        20   data ,g         * 
+  _iic_sd_pt
+                                  000ff752         1   data ,g         * 
+  _iic_rcv_pt
+                                  000ff753         1   data ,g         * 
+  _iic_sd_num
+                                  000ff754         1   data ,g         * 
+  _iic_rcv_num
+                                  000ff755         1   data ,g         * 
+  _iic_com_over_fg
+                                  000ff756         1   data ,g         * 
+  _iic_int_cnt
+                                  000ff757         1   data ,g         * 
+FILE=DefaultBuild\temp_cal.obj
+                                  000ff758  000ff7cf        78
+  _ch0_open_err
+                                  000ff758         4   data ,g         * 
+  _ch1_open_err
+                                  000ff75c         4   data ,g         * 
+  _slg_ch0_temp
+                                  000ff760        10   data ,g         * 
+  _slg_ch1_temp
+                                  000ff770        10   data ,g         * 
+  _slg_ch2_temp
+                                  000ff780        10   data ,g         * 
+  _slg_ch3_temp
+                                  000ff790        10   data ,g         * 
+  _slg_ch0_thermo_volt
+                                  000ff7a0        10   data ,g         * 
+  _slg_ch1_thermo_volt
+                                  000ff7b0        10   data ,g         * 
+  _slg_ch3_thermo_volt
+                                  000ff7c0        10   data ,g         * 
+FILE=DefaultBuild\uart.obj
+                                  000ff7d0  000ff859        8a
+  _rcv_data
+                                  000ff7d0        40   data ,g         * 
+  _rcv_over
+                                  000ff810         1   data ,g         * 
+  _rcv_cnt
+                                  000ff811         1   data ,g         * 
+  _rcv_crc_err
+                                  000ff812         1   data ,g         * 
+  _rcv_status
+                                  000ff814         2   data ,g         * 
+  _rcv_crc_code
+                                  000ff816         2   data ,g         * 
+  _sd_data
+                                  000ff818        40   data ,g         * 
+  _send_pt
+                                  000ff858         1   data ,g         * 
+  _send_num
+                                  000ff859         1   data ,g         * 
+FILE=DefaultBuild\control.obj
+                                  000ff85a  000ff893        3a
+  _slg_rl
+                                  000ff85a         1   data ,g         * 
+  _pre_slg_rl
+                                  000ff85b         1   data ,g         * 
+  _mode_run_stop
+                                  000ff85c         1   data ,g         * 
+  _pre_mode_run_stop
+                                  000ff85d         1   data ,g         * 
+  _step_num
+                                  000ff85e         1   data ,g         * 
+  _flg_cnt_min
+                                  000ff85f         1   data ,g         * 
+  _pid_pv_temp
+                                  000ff860         4   data ,g         * 
+  _pre_pid_pv_temp
+                                  000ff864         4   data ,g         * 
+  _pid_sv_temp
+                                  000ff868         4   data ,g         * 
+  _pid_pv
+                                  000ff86c         4   data ,g         * 
+  _pid_sv
+                                  000ff870         4   data ,g         * 
+  _pid_kp
+                                  000ff874         4   data ,g         * 
+  _pid_i
+                                  000ff878         4   data ,g         * 
+  _pid_ts
+                                  000ff87c         4   data ,g         * 
+  _pid_en
+                                  000ff880         4   data ,g         * 
+  _pid_en1
+                                  000ff884         4   data ,g         * 
+  _pid_mv
+                                  000ff888         4   data ,g         * 
+  _pid_mv1
+                                  000ff88c         4   data ,g         * 
+  _pid_delta_mv
+                                  000ff890         4   data ,g         * 
+
+SECTION=.rrm
+FILE=rlink_generates_02
+                                  000ffedc  000ffedf         4
+
+Absolute value symbols
+FILE=rlink_generates_05
+  __s.text
+                                  00000164         0   none ,g         * 
+  __e.text
+                                  00000257         0   none ,g         * 
+  __s.textf
+                                  00000858         0   none ,g         * 
+  __e.textf
+                                  000017a1         0   none ,g         * 
+  __s.data
+                                  00000080         0   none ,g         * 
+  __e.data
+                                  00000082         0   none ,g         * 
+  __s.dataR
+                                  000ff700         0   none ,g         * 
+  __e.dataR
+                                  000ff702         0   none ,g         * 
+  __s.option_byte
+                                  000000c0         0   none ,g         * 
+  __e.option_byte
+                                  000000c4         0   none ,g         * 
+  __s.bss
+                                  000ff702         0   none ,g         * 
+  __e.bss
+                                  000ff894         0   none ,g         * 
+  __s.const
+                                  00000800         0   none ,g         * 
+  __e.const
+                                  00000858         0   none ,g         * 
+  __s.SLIB
+                                  000017a1         0   none ,g         * 
+  __e.SLIB
+                                  00002ade         0   none ,g         * 
+  __s.constf
+                                  000000d8         0   none ,g         * 
+  __e.constf
+                                  00000164         0   none ,g         * 
+  __s.monitor1
+                                  000000ce         0   none ,g         * 
+  __e.monitor1
+                                  000000d8         0   none ,g         * 
+  __s.monitor2
+                                  00003e00         0   none ,g         * 
+  __e.monitor2
+                                  00004000         0   none ,g         * 
+  __s.rrm
+                                  000ffedc         0   none ,g         * 
+  __e.rrm
+                                  000ffee0         0   none ,g         * 
+  __s.security_id
+                                  000000c4         0   none ,g         * 
+  __e.security_id
+                                  000000ce         0   none ,g         * 
+  __s.vect
+                                  00000000         0   none ,g         * 
+  __e.vect
+                                  00000080         0   none ,g         * 
+  __RAM_ADDR_START
+                                  000ff700         0   none ,g         * 
+  __RAM_ADDR_END
+                                  000ffee0         0   none ,g         * 
+  __STACK_ADDR_START
+                                  000ffedc         0   none ,g         * 
+  __STACK_ADDR_END
+                                  000ff894         0   none ,g         * 
+
+*** Unfilled Areas ***
+
+AREA                                START    END
+
+*** Delete Symbols ***
+
+SYMBOL                                SIZE    INFO
+
+*** Variable Vector Table List ***
+
+ADDRESS  SYMBOL/ADDRESS
+00       _start
+02       fedc
+04       _Dummy
+06       _Dummy
+08       _Dummy
+0a       _Dummy
+0c       _Dummy
+0e       _Dummy
+10       _Dummy
+12       _INT_uart0_send
+14       _INT_uart0_rcv
+16       _Dummy
+18       _Dummy
+1a       _Dummy
+1c       _Dummy
+1e       _Dummy
+20       _Dummy
+22       _Dummy
+24       _Dummy
+26       _Dummy
+28       _Dummy
+2a       _Dummy
+2c       _INT_iica
+2e       _INT_tm02
+30       _Dummy
+32       _Dummy
+34       _Dummy
+36       _Dummy
+38       _INT_interval_timer
+3a       _Dummy
+3c       _Dummy
+3e       _Dummy
+40       _Dummy
+42       _Dummy
+44       _Dummy
+46       _Dummy
+48       _Dummy
+4a       _Dummy
+4c       _Dummy
+4e       _Dummy
+50       _Dummy
+52       _Dummy
+54       _Dummy
+56       _Dummy
+58       _Dummy
+5a       _Dummy
+5c       _Dummy
+5e       _Dummy
+60       _Dummy
+62       _Dummy
+64       _Dummy
+66       _Dummy
+68       _Dummy
+6a       _Dummy
+6c       _Dummy
+6e       _Dummy
+70       _Dummy
+72       _Dummy
+74       _Dummy
+76       _Dummy
+78       _Dummy
+7a       _Dummy
+7c       _Dummy
+7e       _Dummy
